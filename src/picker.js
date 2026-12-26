@@ -89,7 +89,7 @@
   var LANG_STEP = 320;
 
   function text(v) { return String(v === undefined || v === null ? '' : v); }
-  function isDefaultVoice(v) { return !v || /^(?:default|unknown|озвучка|озвучення|перевод|переклад|плеер|player)$/i.test(v); }
+  function isDefaultVoice(v) { return !v || /^(?:default|unknown|озвучка|озвучення|перевод|переклад|плеер|player|не\s+(?:требуется|потрібно|потрібен|указан[ао]?|вказано)|(?:\d{3,4}p|[248]k|hd|full\s*hd|fhd|uhd)(?:\s*hdr)?)$/i.test(v); }
 
   function voiceInfo(item) {
     var raw = text(item && item.voice).replace(/\s+/g, ' ').trim();

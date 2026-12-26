@@ -4,7 +4,7 @@
  * MAGIC BUTTON — start of the plugin. Strict ES5.
  * The search and the sources belong to BLUE-BUTTON NEXT (window.BB8). It is loaded from here when it is
  * not installed. The modules above are run only when BLUE-BUTTON is ready, in whatever order the two
- * scripts came. BLUE-BUTTON NEXT 2.10.x still has this button inside: then nothing is done here.
+ * scripts came. BLUE-BUTTON NEXT 2.10.x and 2.12.0+ have this button inside: then nothing is done here.
  */
 var BLUE = 'https://fikus-sup4ik.github.io/sinia_knopka.io/blue_button';
 var WAIT_MS = 60000;

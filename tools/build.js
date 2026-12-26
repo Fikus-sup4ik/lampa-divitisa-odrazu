@@ -2,7 +2,7 @@
 var fs = require('fs');
 var path = require('path');
 var root = path.join(__dirname, '..');
-var VERSION = '1.0.1';
+var VERSION = '1.0.2';
 function read(m) {
   var t = fs.readFileSync(path.join(root, m), 'utf8').replace(/\r\n/g, '\n').replace(/\n*$/, '\n');
   if (t.indexOf('// ==================== MODULE: ' + m + ' ===') !== 0) throw new Error(m + ' must start with its module header');

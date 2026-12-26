@@ -12,6 +12,8 @@ https://fikus-sup4ik.github.io/lampa-divitisa-odrazu/odrazu.js
 
 Потім перезапустіть Lampa.
 
+> BLUE-BUTTON NEXT 2.12.0 і новіші вже мають цю кнопку всередині. Цей плагін потрібен лише зі старішими версіями.
+
 Фільми шукає [BLUE-BUTTON NEXT](https://github.com/Fikus-sup4ik/sinia_knopka.io) (2.10 або новіший). Якщо його не встановлено, плагін підключить його сам, і на картці буде також синя кнопка.
 
 ## Що вміє
